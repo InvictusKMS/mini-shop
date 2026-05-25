@@ -1,4 +1,6 @@
 target/
+.tools/
+.java-home
 .idea/
 *.iml
 .DS_Store

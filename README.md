@@ -45,6 +45,18 @@ java -version
 
 Глобально устанавливать Maven не нужно, в проект уже добавлен Maven Wrapper.
 
+Если хотите сначала автоматически подготовить Java и зависимости, используйте установщик:
+
+```cmd
+install -r requirements
+```
+
+В PowerShell та же команда запускается так:
+
+```powershell
+.\install.cmd -r requirements
+```
+
 Откройте PowerShell в папке проекта и выполните:
 
 ```powershell
@@ -83,6 +95,7 @@ http://localhost:8080
 - Swagger UI: `http://localhost:8080/swagger-ui.html`
 - Альтернативный адрес Swagger UI: `http://localhost:8080/swagger-ui/index.html`
 - H2 Console: `http://localhost:8080/h2-console`
+- Системные требования для запуска на другом компьютере: `REQUIREMENTS.md`
 
 ## H2 Console
 

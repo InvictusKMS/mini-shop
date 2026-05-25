@@ -1,0 +1,6 @@
+# Mini Shop installer requirements
+java.version=17
+java.downloadUrl=https://api.adoptium.net/v3/binary/latest/17/ga/windows/x64/jdk/hotspot/normal/eclipse?project=jdk
+java.localDir=.tools\jdk17
+maven.goal=compile
+skip.tests=true
