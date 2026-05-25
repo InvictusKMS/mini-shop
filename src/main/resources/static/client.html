@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мини-магазин | Клиент</title>
+    <link rel="stylesheet" href="/css/client.css">
+</head>
+<body>
+<header class="page-header">
+    <div>
+        <a class="back-link" href="/index.html">На главную</a>
+        <h1>Клиентская страница магазина</h1>
+        <p>Выберите товар, найдите нужную категорию и оформите заказ прямо на странице.</p>
+    </div>
+</header>
+
+<main class="client-layout">
+    <section class="catalog-section">
+        <div class="toolbar">
+            <label>
+                Поиск по названию
+                <input type="text" id="searchInput" placeholder="Например, ноутбук">
+            </label>
+
+            <label>
+                Категория
+                <select id="categoryFilter">
+                    <option value="">Все категории</option>
+                </select>
+            </label>
+
+            <label>
+                Сортировка по цене
+                <select id="priceSort">
+                    <option value="">Без сортировки</option>
+                    <option value="asc">Сначала дешевле</option>
+                    <option value="desc">Сначала дороже</option>
+                </select>
+            </label>
+
+            <div class="toolbar-actions">
+                <button id="applyFiltersBtn" type="button">Показать товары</button>
+                <button id="resetFiltersBtn" type="button" class="ghost-button">Сбросить</button>
+            </div>
+        </div>
+
+        <div id="catalogMessage" class="message hidden"></div>
+        <div id="productsContainer" class="products-grid"></div>
+    </section>
+
+    <aside class="order-panel">
+        <h2>Оформление заказа</h2>
+        <p class="selected-product" id="selectedProductLabel">Сначала выберите товар из списка</p>
+
+        <form id="orderForm" class="order-form">
+            <label>
+                Имя клиента
+                <input type="text" id="customerName" placeholder="Введите имя" required>
+            </label>
+
+            <label>
+                Телефон
+                <input type="text" id="customerPhone" placeholder="+375 (29) 123-45-67" required>
+            </label>
+
+            <label>
+                Количество
+                <input type="number" id="orderQuantity" min="1" value="1" required>
+            </label>
+
+            <button type="submit" id="submitOrderBtn">Заказать</button>
+        </form>
+
+        <div id="orderMessage" class="message hidden"></div>
+    </aside>
+</main>
+
+<script src="/js/client.js"></script>
+</body>
+</html>

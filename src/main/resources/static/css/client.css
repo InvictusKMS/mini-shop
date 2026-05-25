@@ -1,0 +1,218 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+    background:
+        linear-gradient(180deg, rgba(178, 226, 221, 0.35), transparent 220px),
+        #f4faf8;
+    color: #21333a;
+}
+
+.page-header {
+    padding: 28px 20px 12px;
+}
+
+.page-header > div {
+    max-width: 1220px;
+    margin: 0 auto;
+}
+
+.back-link {
+    display: inline-block;
+    margin-bottom: 12px;
+    color: #2b6b6f;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.page-header h1 {
+    margin: 0;
+    font-size: clamp(2rem, 4vw, 3rem);
+}
+
+.page-header p {
+    max-width: 760px;
+    line-height: 1.6;
+}
+
+.client-layout {
+    max-width: 1220px;
+    margin: 0 auto;
+    padding: 8px 20px 40px;
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(300px, 360px);
+    gap: 24px;
+}
+
+.catalog-section,
+.order-panel {
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 24px;
+    border: 1px solid rgba(43, 107, 111, 0.12);
+    box-shadow: 0 16px 35px rgba(33, 51, 58, 0.08);
+}
+
+.catalog-section {
+    padding: 22px;
+}
+
+.order-panel {
+    padding: 24px;
+    align-self: start;
+    position: sticky;
+    top: 18px;
+}
+
+.toolbar {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 14px;
+    margin-bottom: 18px;
+}
+
+.toolbar label,
+.order-form label {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-weight: 700;
+    font-size: 0.95rem;
+}
+
+.toolbar-actions {
+    display: flex;
+    gap: 10px;
+    align-items: end;
+}
+
+input,
+select,
+textarea,
+button {
+    font: inherit;
+}
+
+input,
+select,
+textarea {
+    border: 1px solid rgba(33, 51, 58, 0.18);
+    border-radius: 14px;
+    padding: 12px 14px;
+    background: #fff;
+}
+
+button {
+    border: none;
+    border-radius: 14px;
+    padding: 12px 16px;
+    cursor: pointer;
+    font-weight: 700;
+    background: #2b6b6f;
+    color: #fff;
+}
+
+.ghost-button {
+    background: #edf5f4;
+    color: #21333a;
+}
+
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+}
+
+.product-card {
+    background: linear-gradient(180deg, #ffffff 0%, #f4fcfb 100%);
+    border: 1px solid rgba(43, 107, 111, 0.12);
+    border-radius: 20px;
+    padding: 18px;
+}
+
+.product-card h3 {
+    margin-top: 0;
+    margin-bottom: 8px;
+}
+
+.product-card p {
+    margin: 8px 0;
+    line-height: 1.5;
+}
+
+.product-meta {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+    color: #42656b;
+    font-size: 0.92rem;
+}
+
+.product-price {
+    margin: 14px 0 16px;
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+.selected-product {
+    margin-top: 0;
+    padding: 12px 14px;
+    border-radius: 14px;
+    background: #edf8f7;
+    color: #2b6b6f;
+    line-height: 1.5;
+}
+
+.order-form {
+    display: grid;
+    gap: 14px;
+}
+
+.message {
+    margin: 14px 0;
+    padding: 12px 14px;
+    border-radius: 14px;
+    line-height: 1.5;
+}
+
+.message.success {
+    background: #e6f8ef;
+    color: #0d6b3f;
+}
+
+.message.error {
+    background: #feeceb;
+    color: #a12f28;
+}
+
+.hidden {
+    display: none;
+}
+
+@media (max-width: 980px) {
+    .client-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .order-panel {
+        position: static;
+    }
+
+    .toolbar {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 640px) {
+    .toolbar {
+        grid-template-columns: 1fr;
+    }
+
+    .toolbar-actions {
+        align-items: stretch;
+    }
+
+    .toolbar-actions button {
+        flex: 1;
+    }
+}

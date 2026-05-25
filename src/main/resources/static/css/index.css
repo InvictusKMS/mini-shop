@@ -1,0 +1,110 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+    background:
+        radial-gradient(circle at top, rgba(255, 223, 186, 0.75), transparent 35%),
+        linear-gradient(135deg, #f8f3e8 0%, #eef3f8 100%);
+    color: #253342;
+}
+
+.landing {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 48px 20px 64px;
+}
+
+.hero {
+    background: rgba(255, 255, 255, 0.8);
+    border: 1px solid rgba(37, 51, 66, 0.1);
+    border-radius: 28px;
+    padding: 40px;
+    box-shadow: 0 18px 40px rgba(37, 51, 66, 0.08);
+}
+
+.eyebrow {
+    margin: 0 0 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.16em;
+    font-size: 0.82rem;
+    color: #956d31;
+}
+
+.hero h1 {
+    margin: 0;
+    font-size: clamp(2.1rem, 5vw, 3.5rem);
+}
+
+.subtitle {
+    max-width: 700px;
+    margin: 18px 0 0;
+    font-size: 1.05rem;
+    line-height: 1.7;
+}
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 28px;
+}
+
+.primary-link,
+.secondary-link,
+.info-card a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 18px;
+    border-radius: 14px;
+    text-decoration: none;
+    font-weight: 700;
+    transition: 0.2s ease;
+}
+
+.primary-link {
+    background: #253342;
+    color: #fff;
+}
+
+.secondary-link,
+.info-card a {
+    background: #fff;
+    color: #253342;
+    border: 1px solid rgba(37, 51, 66, 0.15);
+}
+
+.primary-link:hover,
+.secondary-link:hover,
+.info-card a:hover {
+    transform: translateY(-1px);
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 18px;
+    margin-top: 28px;
+}
+
+.info-card {
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 22px;
+    padding: 26px;
+    box-shadow: 0 14px 30px rgba(37, 51, 66, 0.07);
+}
+
+.info-card h2 {
+    margin-top: 0;
+}
+
+.info-card p {
+    line-height: 1.6;
+    min-height: 72px;
+}
+
+@media (max-width: 720px) {
+    .hero {
+        padding: 28px 22px;
+    }
+}
